@@ -1,0 +1,149 @@
+[
+  {
+    "facultyId": "FAC20001",
+    "facultyName": "Dr. Ramesh Kumar",
+    "departName": "Mechanical Engineering",
+    "purpose": "Industrial visit",
+    "modeOfTransport": "Bus",
+    "startDate": "2024-09-28T08:30:00.000Z",
+    "endDate": "2024-09-28T18:00:00.000Z",
+    "proof": "uploads/1696300012345-industrial-visit-approval.pdf",
+    "status": "approved"
+  },
+  {
+    "facultyId": "FAC20002",
+    "facultyName": "Prof. Sangeeta Sharma",
+    "departName": "Electrical Engineering",
+    "purpose": "Chief guest",
+    "modeOfTransport": "Car",
+    "startDate": "2024-10-05T09:00:00.000Z",
+    "endDate": "2024-10-05T20:00:00.000Z",
+    "proof": "uploads/1696400023456-chief-guest-fest.pdf",
+    "status": "pending"
+  },
+  {
+    "facultyId": "FAC20003",
+    "facultyName": "Dr. Arvind Singh",
+    "departName": "Civil Engineering",
+    "purpose": "Industrial visit",
+    "modeOfTransport": "Bus",
+    "startDate": "2024-10-12T07:45:00.000Z",
+    "endDate": "2024-10-12T18:30:00.000Z",
+    "proof": "uploads/1696500034567-industrial-visit-construction.pdf",
+    "status": "rejected",
+    "remarks": "upload signed pdf"
+  },
+  {
+    "facultyId": "FAC20004",
+    "facultyName": "Dr. Priya Iyer",
+    "departName": "Architecture",
+    "purpose": "Chief guest",
+    "modeOfTransport": "Car",
+    "startDate": "2024-11-15T10:00:00.000Z",
+    "endDate": "2024-11-15T17:00:00.000Z",
+    "proof": "uploads/1696600045678-chief-guest-design.pdf",
+    "status": "approved"
+  },
+  {
+    "facultyId": "FAC20005",
+    "facultyName": "Prof. Rajesh Patel",
+    "departName": "Automobile Engineering",
+    "purpose": "Industrial visit",
+    "modeOfTransport": "Bus",
+    "startDate": "2024-12-01T08:00:00.000Z",
+    "endDate": "2024-12-01T19:00:00.000Z",
+    "proof": "uploads/1696700056789-industrial-visit-automobile.pdf",
+    "status": "pending"
+  },
+  {
+    "facultyId": "FAC20006",
+    "facultyName": "Dr. Shalini Gupta",
+    "departName": "Biotechnology",
+    "purpose": "Chief guest",
+    "modeOfTransport": "Car",
+    "startDate": "2024-12-10T09:30:00.000Z",
+    "endDate": "2024-12-10T18:30:00.000Z",
+    "proof": "uploads/1696800067890-chief-guest-science.pdf",
+    "status": "approved"
+  },
+  {
+    "facultyId": "FAC20007",
+    "facultyName": "Prof. Vishal Rao",
+    "departName": "Chemical Engineering",
+    "purpose": "Industrial visit",
+    "modeOfTransport": "Bus",
+    "startDate": "2024-09-30T07:00:00.000Z",
+    "endDate": "2024-09-30T17:00:00.000Z",
+    "proof": "uploads/1696900078901-industrial-visit-chemical.pdf",
+    "status": "rejected",
+    "remarks": "Upload all pdf"
+  },
+  {
+    "facultyId": "FAC20008",
+    "facultyName": "Dr. Meera Deshmukh",
+    "departName": "Pharmacy",
+    "purpose": "Chief guest",
+    "modeOfTransport": "Car",
+    "startDate": "2024-11-01T09:00:00.000Z",
+    "endDate": "2024-11-01T18:00:00.000Z",
+    "proof": "uploads/1697000089012-chief-guest-medical.pdf",
+    "status": "pending"
+  },
+  {
+    "facultyId": "FAC20009",
+    "facultyName": "Prof. Abhinav Kapoor",
+    "departName": "Computer Science",
+    "purpose": "Industrial visit",
+    "modeOfTransport": "Bus",
+    "startDate": "2024-10-20T08:00:00.000Z",
+    "endDate": "2024-10-20T19:00:00.000Z",
+    "proof": "uploads/1697100090123-industrial-visit-it.pdf",
+    "status": "approved"
+  },
+  {
+    "facultyId": "FAC20010",
+    "facultyName": "Dr. Neha Verma",
+    "departName": "Information Technology",
+    "purpose": "Chief guest",
+    "modeOfTransport": "Car",
+    "startDate": "2024-11-25T09:00:00.000Z",
+    "endDate": "2024-11-25T17:00:00.000Z",
+    "proof": "uploads/1697200101234-chief-guest-tech-expo.pdf",
+    "status": "approved"
+  },
+  {
+    "facultyId": "FAC20011",
+    "facultyName": "Dr. Neha Verma",
+    "departName": "Information Technology",
+    "purpose": "Chief guest",
+    "modeOfTransport": "Car",
+    "startDate": "2024-11-25T09:00:00.000Z",
+    "endDate": "2024-11-25T17:00:00.000Z",
+    "proof": "uploads/1697200101234-chief-guest-tech-expo.pdf",
+    "status": "pending"
+  },
+  {
+    "facultyId": "FAC20012",
+    "facultyName": "Dr. Neha Verma",
+    "departName": "Information Technology",
+    "purpose": "Chief guest",
+    "modeOfTransport": "Car",
+    "startDate": "2024-11-25T09:00:00.000Z",
+    "endDate": "2024-11-25T17:00:00.000Z",
+    "proof": "uploads/1697200101234-chief-guest-tech-expo.pdf",
+    "status": "rejected",
+    "remarks": "Upload correctly"
+  },
+  {
+    "facultyId": "FAC20050",
+    "facultyName": "Dr. Neha Verma",
+    "departName": "Information Technology",
+    "purpose": "Chief guest",
+    "modeOfTransport": "Car",
+    "startDate": "2024-11-25T09:00:00.000Z",
+    "endDate": "2024-11-25T17:00:00.000Z",
+    "proof": "uploads/1697200101234-chief-guest-tech-expo.pdf",
+    "status": "rejected",
+    "remarks": "Upload correctly"
+  }
+]
